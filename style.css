@@ -728,7 +728,7 @@ body{
 .misson-bottom{
     margin: 2rem 5%;
     padding: 2.5rem 3rem;
-    background: white;
+    background: var(--bg-light);
     border-radius: 3rem;
 }
 .misson-bottom h2{
@@ -817,7 +817,7 @@ body{
 .vision-bottom{
     margin: 2rem 5%;
     padding: 2.5rem 3rem;
-    background: white;
+    background: var(--bg-light);
     border-radius: 3rem;
 }
 .vision-bottom h2{
